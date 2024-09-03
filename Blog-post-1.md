@@ -10,4 +10,5 @@ One of the key features of XR technologies is an addition of sensors, visors or 
 
 
 ***
-_Authors: Matas Armonaitis, Vladislav Sarafutdinov_
+_Authors: Matas Armonaitis, Vladislav Sarafutdinov, Dragos Daniel Bonaparte, Luis Bertorelli Guzman_
+_Editors: editless_
